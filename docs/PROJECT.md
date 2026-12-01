@@ -1,0 +1,2 @@
+# LOTO MAP
+Test MVP, Slovak mobile web. GitHub Pages + Supabase. Public source, private database and layout storage. No real workplace data without authorization. No digital proof of isolation. Modules: auth, map, active records, history, print QR, layout admin, user approval, audit. Pending: email notifications, photos, PDF/DWG, zoom, full tests, dependency lockfile. Static ES modules via pinned esm.sh dependencies; migrate to bundled dependencies before production.
