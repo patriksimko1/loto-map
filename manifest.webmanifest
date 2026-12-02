@@ -1,11 +1,11 @@
 {
   "name": "LOTO MAP",
   "short_name": "LOTO MAP",
-  "start_url": "./",
+  "start_url": "./?v=014",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f2f6f7",
-  "theme_color": "#122c38",
+  "background_color": "#F7F4FA",
+  "theme_color": "#4F2170",
   "icons": [
     {
       "src": "icon.svg",
